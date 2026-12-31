@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul",
+    "age": 24,
+    "course": "CSE"
+  },
+  {
+    "id": 3,
+    "name": "Priya",
+    "age": 22,
+    "course": "CSE"
+  },
+  {
+    "id": 4,
+    "name": "Neha",
+    "age": 20,
+    "course": "ECE"
+  },
+  {
+    "id": 5,
+    "name": "Rohit",
+    "age": 23,
+    "course": "IT"
+  }
+]
